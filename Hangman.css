@@ -1,0 +1,220 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+.halter {
+    width: 250px;
+    height: 300px;
+    border-radius: 5px;
+    background: #fff;
+    animation: appear 1s;
+}
+
+.halter>* {
+    border: 1px solid #000;
+    position: relative;
+    display: none;
+}
+
+#rope {
+    width: 1px;
+    height: 50px;
+    left:124px; 
+}
+#heads {
+    
+    width:50px;
+    height: 50px;
+    left: 100px;
+    border-radius: 50%;
+}
+
+#torso {
+    width:0.1px;
+    height:70px;
+    left: 124px;
+
+}
+
+#leftHand {
+    width: 1px;
+    height: 50px;
+    rotate: -60deg;
+    left:101px;
+    bottom: 80px;
+}
+
+#rightHand {
+    width: 1px;
+    height: 50px;
+    rotate: 60deg;
+    left:145px;
+    bottom: 129px; 
+}
+
+#leftLeg {
+    rotate: 45deg;
+    width:1px;
+    height: 50px;
+    bottom: 109px;
+    left: 107px;
+
+}
+
+#rightLeg {
+    rotate: -45deg;
+    width:1px;
+    height: 50px;
+    bottom: 157px;
+    left: 141px;
+}
+
+.MainGame {
+    background: radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+.keys {
+    background: radial-gradient(#fff, #ccc) no-repeat fixed;
+    display: grid;
+    grid-template-areas: 
+    "q w e r t y u i o p"
+    "a s d f g h j k l ."
+    ". z x c v b n m . .";
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 1px 1px hsl(0deg 0% 0% / 0.075),
+      0 2px 2px hsl(0deg 0% 0% / 0.075),
+      0 4px 4px hsl(0deg 0% 0% / 0.075),
+      0 8px 8px hsl(0deg 0% 0% / 0.075),
+      0 16px 16px hsl(0deg 0% 0% / 0.075);
+}
+
+#button1 {
+    grid-area: q;
+}
+
+#button2 {
+    grid-area: w;
+}
+
+#button3 {
+    grid-area: e;
+}
+
+#button4 {
+    grid-area: r;
+}
+
+#button5 {
+    grid-area: t;
+}
+
+#button6 {
+    grid-area: y;
+}
+
+#button7 {
+    grid-area: u;
+}
+
+#button8 {
+    grid-area: i;
+}
+
+#button9 {
+    grid-area: o;
+}
+
+#button10 {
+    grid-area: p;
+}
+
+#button11 {
+    grid-area: a;
+}
+
+#button12 {
+    grid-area: s;
+}
+
+#button13 {
+    grid-area: d;
+}
+
+#button14 {
+    grid-area: f;
+}
+
+#button15 {
+    grid-area: g;
+}
+
+#button16 {
+    grid-area: h;
+}
+
+#button17 {
+    grid-area: j;
+}
+
+#button18 {
+    grid-area: k;
+}
+
+#button19 {
+    grid-area: l;
+}
+
+#button20 {
+    grid-area: z;
+}
+
+#button21 {
+    grid-area: x;
+}
+
+#button22 {
+    grid-area: c;
+}
+
+#button23 {
+    grid-area: v;
+}
+
+#button24 {
+    grid-area: b;
+}
+
+#button25 {
+    grid-area: n;
+}
+
+#button26 {
+    grid-area: m;
+}
+
+button {
+    padding: 15px;
+    margin: 5px;
+    border-radius: 50%;
+    border: none;
+    color: #fff;
+    background: #c00;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+button:hover {
+    transform: scale(1.2);
+    background: #f00;
+}

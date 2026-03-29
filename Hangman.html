@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Hangman</title>
+        <link rel="stylesheet" href="Hangman.css">
+    </head>
+    <body>
+        <div class="MainGame">
+            <div class="halter">
+                <div id="rope"></div>
+                <div id="heads"></div>
+                <div id="torso"></div>
+                <div id="leftHand"></div>
+                <div id="rightHand"></div>
+                <div id="leftLeg"></div>
+                <div id="rightLeg"></div> 
+            </div>  
+            <p id="WordToGuess"></p>    
+            <div class="keys">
+                <button id="button1" onclick="addLetter('Q', 'button1')">Q</button>
+                <button id="button2" onclick="addLetter('W', 'button2')">W</button>
+                <button id="button3" onclick="addLetter('E', 'button3')">E</button>
+                <button id="button4" onclick="addLetter('R', 'button4')">R</button>
+                <button id="button5" onclick="addLetter('T', 'button5')">T</button>
+                <button id="button6" onclick="addLetter('Y', 'button6')">Y</button>
+                <button id="button7" onclick="addLetter('U', 'button7')">U</button>
+                <button id="button8" onclick="addLetter('I', 'button8')">I</button>
+                <button id="button9" onclick="addLetter('O', 'button9')">O</button>
+                <button id="button10" onclick="addLetter('P', 'button10')">P</button>
+                <button id="button11" onclick="addLetter('A', 'button11')">A</button>
+                <button id="button12" onclick="addLetter('S', 'button12')">S</button>
+                <button id="button13" onclick="addLetter('D', 'button13')">D</button>
+                <button id="button14" onclick="addLetter('F', 'button14')">F</button>
+                <button id="button15" onclick="addLetter('G', 'button15')">G</button>
+                <button id="button16" onclick="addLetter('H', 'button16')">H</button>
+                <button id="button17" onclick="addLetter('J', 'button17')">J</button>
+                <button id="button18" onclick="addLetter('K', 'button18')">K</button>
+                <button id="button19" onclick="addLetter('L', 'button19')">L</button>
+                <button id="button20" onclick="addLetter('Z', 'button20')">Z</button>
+                <button id="button21" onclick="addLetter('X', 'button21')">X</button>
+                <button id="button22" onclick="addLetter('C', 'button22')">C</button>
+                <button id="button23" onclick="addLetter('V', 'button23')">V</button>
+                <button id="button24" onclick="addLetter('B', 'button24')">B</button>
+                <button id="button25" onclick="addLetter('N', 'button25')">N</button>
+                <button id="button26" onclick="addLetter('M', 'button26')">M</button>
+            </div>
+            <p id="MistakeCounter">Mistakes: 0</p>
+        </div>
+        <script src="Hangman.js"></script>
+    </body>
+</html> 
