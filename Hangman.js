@@ -20,7 +20,8 @@ function finishGame() {
         disbalingButtons[i].style.display = "none";
     } 
 }
-function addLetter(letter, buttonID) {
+
+function verifyLetter(letter, word) {
     let isInWord = false, len = guess.length;
     const modification = guess.split("");
     for (let i = 0; i < len; ++i) { 
@@ -28,9 +29,13 @@ function addLetter(letter, buttonID) {
             isInWord = true;
             modification[i] = letter;
         } 
-    } 
+    }
     guess = modification.join("");  
-    if (!isInWord) {
+    return isInWord;  
+}  
+
+function addLetter(letter, buttonID) { 
+    if (!verifyLetter(letter, word)) {
         ++mistakes;
         updateGameStatus(`Mistakes: ${mistakes}`);
         if (mistakes === 1) {
